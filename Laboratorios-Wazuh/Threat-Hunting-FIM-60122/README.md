@@ -21,4 +21,4 @@ Búsqueda en el índice `wazuh-alerts-*` filtrando `rule.id: 60122` (eventos de 
 * **Agente y origen:** `DESKTOP-10UHGTL` (`agent.id: 003`, `agent.ip: 192.168.1.13`) reportando al gestor `wazuh-server` con `data.win.eventdata.ipAddress: 127.0.0.1` y `logonProcessName: User32`.
 * **Proceso y estado:** `svchost.exe` (`processId: 0x998`), paquete `Negotiate`, `subStatus: 0xc0000380` y `failureReason: %%2304`.
 
-![Discover rule.id 60122](Captura%20de%20pantalla%202026-05-23%20130543.jpg)
+![Discover rule.id 60122](Captura%20de%20pantalla%202026-12-13%20215202.png)
